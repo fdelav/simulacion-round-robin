@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="Simulasion Round Robin"
+run/main_scene="uid://lquflvyv6pdw"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
 

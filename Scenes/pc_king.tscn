@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dh4gckyg1grea"]
+
+[ext_resource type="Script" uid="uid://bmd0rlmrviuip" path="res://Scenes/pc_king.gd" id="1_k050f"]
+
+[node name="PcKing" type="Node" unique_id=76906690]
+script = ExtResource("1_k050f")
