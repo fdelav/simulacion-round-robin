@@ -1,6 +1,6 @@
 extends Node
 
-signal on_data_pushed(data)
+signal data_pushed(data)
 
 var iteration = 0
 
@@ -19,6 +19,6 @@ func _create_data_string():
 
 func push_data():
 	var data = _create_data_string()
-	on_data_pushed.emit(data)
+	data_pushed.emit(data)
 	iteration += 1
 	print("data: " + data + " pushed")
