@@ -1,7 +1,11 @@
 [gd_scene format=3 uid="uid://lquflvyv6pdw"]
 
 [ext_resource type="PackedScene" uid="uid://dh4gckyg1grea" path="res://Scenes/pc_king.tscn" id="1_52fb6"]
+[ext_resource type="PackedScene" uid="uid://bmyqnqqfo4yrw" path="res://Scenes/pc_minion.tscn" id="2_6l7je"]
 
 [node name="MainScene" type="Node2D" unique_id=554798428]
 
 [node name="PcKing" parent="." unique_id=76906690 instance=ExtResource("1_52fb6")]
+
+[node name="PcMinion" parent="." unique_id=1291765488 node_paths=PackedStringArray("pc_king") instance=ExtResource("2_6l7je")]
+pc_king = NodePath("../PcKing")

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bmyqnqqfo4yrw"]
+
+[ext_resource type="Script" uid="uid://boiyedvihrjra" path="res://Scenes/pc_minion.gd" id="1_frxp8"]
+
+[node name="PcMinion" type="Node" unique_id=1291765488]
+script = ExtResource("1_frxp8")
