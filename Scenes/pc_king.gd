@@ -8,14 +8,9 @@ var iteration = 0
 func _ready():
 	push_data()
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta):
-	pass
-
 # Create data string
 func _create_data_string():
-	pass
+	return "M" + str(iteration)
 
 func push_data():
 	var data = _create_data_string()
