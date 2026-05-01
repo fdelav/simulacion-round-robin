@@ -27,7 +27,7 @@ func _check_id():
 	if id == iteration:
 		is_selected = true
 		selected.emit()
-	else:
+	elif is_selected:
 		is_selected = false
 		deselected.emit()
 

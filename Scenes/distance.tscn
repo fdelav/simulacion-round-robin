@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://7div0x0taf7y"]
+
+[ext_resource type="Texture2D" uid="uid://bpn81cx21wys8" path="res://Assets/distance_rectangle.svg" id="1_5d3y2"]
+
+[node name="Distance" type="Sprite2D" unique_id=296063087]
+texture = ExtResource("1_5d3y2")

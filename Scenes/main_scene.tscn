@@ -2,10 +2,40 @@
 
 [ext_resource type="PackedScene" uid="uid://dh4gckyg1grea" path="res://Scenes/pc_king.tscn" id="1_52fb6"]
 [ext_resource type="PackedScene" uid="uid://bmyqnqqfo4yrw" path="res://Scenes/pc_minion.tscn" id="2_6l7je"]
+[ext_resource type="PackedScene" uid="uid://bmgbtefughrhq" path="res://Scenes/pc_ui.tscn" id="3_jv6wh"]
 
 [node name="MainScene" type="Node2D" unique_id=554798428]
+
+[node name="Button" type="Button" parent="." unique_id=1342348781]
+offset_left = 489.0
+offset_top = 510.0
+offset_right = 595.0
+offset_bottom = 541.0
+text = "añadir datos"
 
 [node name="PcKing" parent="." unique_id=76906690 instance=ExtResource("1_52fb6")]
 
 [node name="PcMinion" parent="." unique_id=1291765488 node_paths=PackedStringArray("pc_king") instance=ExtResource("2_6l7je")]
 pc_king = NodePath("../PcKing")
+
+[node name="PcMinion2" parent="." unique_id=329446609 node_paths=PackedStringArray("pc_king") instance=ExtResource("2_6l7je")]
+id = 1
+pc_king = NodePath("../PcKing")
+
+[node name="PcMinion3" parent="." unique_id=1961407400 node_paths=PackedStringArray("pc_king") instance=ExtResource("2_6l7je")]
+id = 2
+pc_king = NodePath("../PcKing")
+
+[node name="PcUi" parent="." unique_id=1390016482 node_paths=PackedStringArray("pc_minion") instance=ExtResource("3_jv6wh")]
+position = Vector2(272, 273)
+pc_minion = NodePath("../PcMinion")
+
+[node name="PcUi2" parent="." unique_id=1731959460 node_paths=PackedStringArray("pc_minion") instance=ExtResource("3_jv6wh")]
+position = Vector2(539, 278)
+pc_minion = NodePath("../PcMinion2")
+
+[node name="PcUi3" parent="." unique_id=2038807490 node_paths=PackedStringArray("pc_minion") instance=ExtResource("3_jv6wh")]
+position = Vector2(833, 284)
+pc_minion = NodePath("../PcMinion3")
+
+[connection signal="pressed" from="Button" to="PcKing" method="push_data"]

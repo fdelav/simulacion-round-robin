@@ -16,4 +16,4 @@ func push_data():
 	var data = _create_data_string()
 	data_pushed.emit(data)
 	iteration += 1
-	print("data: " + data + " pushed")
+	#print("data: " + data + " pushed")

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://c21bff454dcx8"]
+
+[ext_resource type="Texture2D" uid="uid://rp82g3pbno5v" path="res://Assets/variable_rectangle.svg" id="1_0ismg"]
+
+[node name="Variable" type="Sprite2D" unique_id=597494337]
+texture = ExtResource("1_0ismg")
+
+[node name="Label" type="Label" parent="." unique_id=1494580363]
+offset_left = -27.0
+offset_top = -11.0
+offset_right = 28.0
+offset_bottom = 12.0
+text = "M1"
+horizontal_alignment = 1
+vertical_alignment = 1
